@@ -1,5 +1,7 @@
 # Welcome to the Join The Illagers Wiki!
 
+![join the illagers logo text](https://cdn.modrinth.com/data/PPTLaefM/images/cdcc243a73715a5331fee905f240bbdaae6b07b0.jpeg)
+
 There is not a whole lot to add right now as there aren't many additions.
 
 <details>
