@@ -1,4 +1,4 @@
-## Some changes have been made to the Vanilla game. Here's what they are if you're curious.
+## Loot Tables
 
 
 <details>
@@ -15,6 +15,8 @@ Warden can drop **_Abyss_** and **_Soul_**
 Allay and Vex will always drop one **_Soul_**
 
 <br>
+
+## Functionality
 
 </details>
 
