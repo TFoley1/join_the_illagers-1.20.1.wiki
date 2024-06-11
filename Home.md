@@ -1,6 +1,4 @@
-
-
-![join the illagers logo text](https://cdn.modrinth.com/data/PPTLaefM/images/cdcc243a73715a5331fee905f240bbdaae6b07b0.jpeg)
+<img style="border-radius:20%" alt="join the illagers logo text" src="https://cdn.modrinth.com/data/PPTLaefM/images/cdcc243a73715a5331fee905f240bbdaae6b07b0.jpeg" >
 
 There is not a whole lot to add right now as there aren't many additions. But what I can tell you is this mod is supposed to be a vanilla way to let you "side" with the Illagers and use their magic. In the future the plan is to implement rewards for joining the illagers, pillaging raids, new structures and ways to play the game.
 
