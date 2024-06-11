@@ -16,8 +16,6 @@ Allay and Vex will always drop one **_Soul_**
 
 <br>
 
-## Functionality
-
 </details>
 
 
@@ -42,3 +40,4 @@ Armorer can give **_Emerald Crown_** as a gift after a raid
 
 </details> 
 
+## Functionality
