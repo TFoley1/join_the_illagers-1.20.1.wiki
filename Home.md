@@ -37,11 +37,7 @@ Non-Functional:
 Fang Spell - Summons fang spell from the evoker
 <br>
 Vex Spell - Summons 3 vex when used
-<br>
-Prism - Shoots a single light beam, drains xp
-<br>
-Copperbound Prism - Shoots a solid beam of light, drains xp
-<br>
+
 </details> 
 
 
