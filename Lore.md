@@ -12,7 +12,7 @@ Now there's a few questions to ask about what the Illagers might have to gain ex
 
 1. Why would they be down there?
 2. Why aren't they there anymore?
-3. What did they gain or lose in their expedition to the Deep Dark
+3. What did they gain or lose in their expedition to the Deep Dark?
 
 Sculk is a organism/fungi fueled by XP and Soul. Other theories suggest that Illagers might use XP (and lapis) as some sort of magic tool. Players do the same when enchanting. A being that also uses XP as a tool to survive would most likely intrigue the Evokers, the magic users of the Illagers. Most likely they were there to experiment on Sculk and see if they can use it in any way. The woodland mansions also have theories that suggest experiments are being performed. This is where the idea of Abyss and Abyssium come from. The Illagers seperated the Soul and XP/Sculk out. You (the player) can combine them again to create a refined version of Sculk for tools and armor. Abyssium is not the same as sculk thoough. It's like an experiment in chemistry, like when you change something chemically. In this case it has be changed in terms of magic/lifeforce.
 
