@@ -31,7 +31,6 @@ Buried Treasure can contain **_Prism_** and **_Emerald Crown_**
 
 Ancient City chests can contain **_Abyss_** and **_Soul_**
 
-Armorer village chests can contain **_Prism_**
 
 Armorer can give **_Emerald Crown_** as a gift after a raid
 
