@@ -35,7 +35,7 @@ A new way of implementing loot that I may add as a whole seperate mod/datapack. 
 
 Honey Glazed Chicken = Honey + Cooked Chicken
 
-Sweet Berry Pie = Sweet Berry + Sugar + Egg
+Sweet Berry Pie = Sweet Berry + Wheat + Egg
 
 
 </details> 
