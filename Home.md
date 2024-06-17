@@ -14,10 +14,12 @@ In [Lore](https://github.com/TFoley1/join_the_illagers-1.20.1/wiki/Lore) you'll 
 ### Basic New Content
 <details>
 <summary>Abyssium</summary>
-<br>
-Just know that Abyssium works just like Netherite. It doesn't generate yet but you can upgrade your equipment in the same way.
-<br>
-When you wear a full set it will give you the speed status effect.
+
+
+Abyssium works just like Netherite. It Components generate throughout the world. Soul and Abyss Create Abyssium which can be smelted into Abyssium Ingots that can be used to upgrade Diamond armor.
+
+
+When you wear a full set it will give you a new status effect, Soulbound. 
 </details> 
 
 <details>
@@ -28,23 +30,28 @@ A new way of implementing loot that I may add as a whole seperate mod/datapack. 
 
 <details>
 <summary>Food Items</summary>
-<br>
+
+
+
 Honey Glazed Chicken = Honey + Cooked Chicken
-<br>
+
 Sweet Berry Pie = Sweet Berry + Sugar + Egg
+
+
 </details> 
 <details>
 <summary>Special Items</summary>
-<br>
+
 Functional:
-<br><br>
+
 Emerald Crown - When worm gives you the Hero of the Village Effect
-<br><br>
+
+
+Vex Spell - Summons 1 vex when used with a short cooldown
+
 Non-Functional:
-<br><br>
+
 Fang Spell - Summons fang spell from the evoker
-<br>
-Vex Spell - Summons 3 vex when used
 
 </details> 
 
