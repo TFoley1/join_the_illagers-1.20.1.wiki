@@ -2,6 +2,14 @@
 
 There is not a whole lot to add right now as there aren't many additions. But what I can tell you is this mod is supposed to be a vanilla way to let you "side" with the Illagers and use their magic. In the future the plan is to implement rewards for joining the illagers, pillaging raids, new structures and ways to play the game.
 
+Here you can find info about new items and mechanics of the mod!
+
+In [Changes to Vanilla](https://github.com/TFoley1/join_the_illagers-1.20.1/wiki/Changes-to-Vanilla) you'll find changes to Villagers, Illagers, loot tables etc.
+
+In [Structues](https://github.com/TFoley1/join_the_illagers-1.20.1/wiki/Structures) you'll find info on the Structures added to the mod and some technical details on them as well.
+
+In [Lore](https://github.com/TFoley1/join_the_illagers-1.20.1/wiki/Lore) you'll find all the details on why this mod was even created and how it aspires to live up to an official Minecraft update. 
+
 
 ### Basic New Content
 <details>
